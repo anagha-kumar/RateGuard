@@ -43,15 +43,7 @@ All of this logic executes atomically inside Redis to prevent race conditions.
 
 ##  Architecture
 
-Client  
-↓  
-FastAPI Application  
-↓  
-Rate Limiter Middleware  
-↓  
-Redis (Atomic Lua Script Execution)  
-
-Redis acts as the shared state store, enabling correctness across multiple app instances.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7fbdcfbb-2324-40ad-a85c-3e8135ab722e" />
 
 ---
 
